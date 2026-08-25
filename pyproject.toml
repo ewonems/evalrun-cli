@@ -1,0 +1,9 @@
+[project]
+name = "evalrun-cli"
+version = "0.1.0"
+description = "Score prompt cases against local stub responses with a small stdlib runner."
+authors = [{ name = "Maya Graham" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+evalrun = "evalrun.cli:main"
